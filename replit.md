@@ -8,11 +8,15 @@ A complete, responsive fashion model portfolio website built with pure HTML, CSS
 **Current State**: Fully functional and running on Python's HTTP server on port 5000.
 
 ## Recent Changes
-- **November 19, 2025**: Initial project creation
+- **November 19, 2025**: Initial project creation and updates
   - Created comprehensive HTML structure with all required sections
   - Implemented responsive CSS with modern animations and hover effects
   - Added vanilla JavaScript for lightbox, mobile menu, smooth scroll, and video modal
   - Set up Python HTTP server workflow for serving static files
+  - Updated portfolio images to be category-appropriate (Editorial, Commercial, Runway, Beauty)
+  - Replaced video with working sample video URL
+  - Updated Polaroids section to use same person (currently using different crops of same image - replace with actual model photos for best results)
+  - Fixed JavaScript error in smooth scroll for href="#" anchors
 
 ## Project Architecture
 
